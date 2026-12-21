@@ -9,4 +9,4 @@ def greet(lang):
         return 'Hello'  # Default greeting
 
 language = input("Enter language code (en/es/fr): ")
-print(greet(), language)
+print(greet(language))
