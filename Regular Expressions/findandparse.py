@@ -4,6 +4,6 @@ import re
 # [^ ] looks for non-blank character and * represents many no. of times
 fname = open('mbox-short.txt')
 for line in fname:
-    y = re.findall('@([^ ]*)', line.rstrip())
+    y = re.findall('@([^ ]*)', line.rstrip()) 
     if y == []: continue
     print(y)
